@@ -1,0 +1,6 @@
+{
+  "name": "Bingo Guard QR",
+  "description": "Offline-first Bingo card registration and anti-duplicate guard across Admin and Registrar devices over a local Wi-Fi Hotspot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

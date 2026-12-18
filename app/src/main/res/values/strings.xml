@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Bingo Guard QR</string>
+    <string name="role_admin">Admin (አድሚን)</string>
+    <string name="role_registrar">Registrar (መዝጋቢ)</string>
+    <string name="scan_action">ስካን አድርግ • Scan QR</string>
+    <string name="registered_status">ተመዝግቧል • Registered</string>
+    <string name="duplicate_status">ዲፕሊኬት! ቀድሞ ተይዟል</string>
+    <string name="flashlight_label">ፍላሽ ላይት • Torch</string>
+    <string name="registered_cards_label">የተመዘገቡ ካርቴላዎች • Registered Cards</string>
+    <string name="camera_permission_title">Camera Access Needed • የካሜራ ፈቃድ</string>
+    <string name="camera_permission_rationale">Bingo Guard QR needs camera access to scan player cartela QR codes and Admin connection QR codes offline.</string>
+    <string name="grant_permission">Allow Camera • ካሜራ ፍቀድ</string>
+</resources>
